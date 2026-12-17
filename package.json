@@ -25,6 +25,7 @@
   "build": {
     "appId": "net.spsproject.markdowneditor",
     "productName": "MarkdownEditor",
+    "afterPack": "build/afterPack.js",
     "fileAssociations": [
       {
         "ext": "md",
